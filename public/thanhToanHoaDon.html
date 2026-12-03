@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thanh Toán Hóa Đơn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card-dialog">
+        <h2>Thanh toán hóa đơn</h2>
+        
+        <div class="form-group">
+            <label>Mã hóa đơn:</label>
+            <input type="text" id="maHoaDon" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Khách thuê:</label>
+            <input type="text" id="khachThue" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Tổng tiền:</label>
+            <input type="text" id="tongTien" class="input-highlight" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Số tiền còn nợ:</label>
+            <input type="text" id="soTienConNo" readonly>
+        </div>
+
+        <div class="form-group">
+            <label>Trạng thái thanh toán:</label>
+            <div id="trangThaiBadge" class="badge badge-pending">Chưa thanh toán</div>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn btn-primary" onclick="thanhToanGD.xacNhanThanhToan()">Xác nhận thanh toán</button>
+            <button class="btn btn-danger" onclick="thanhToanGD.dong()">Đóng</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        const thanhToanGD = new ThanhToanHoaDonGD("HD202612_P101");
+        thanhToanGD.hienThi();
+    </script>
+</body>
+</html>

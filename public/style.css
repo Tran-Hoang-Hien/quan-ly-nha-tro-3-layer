@@ -1,0 +1,75 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Style màn hình QuanLyNhaTro_GD */
+.dashboard-card {
+    background: #ffffff;
+    width: 460px;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.subtitle { color: #666; font-size: 13px; margin-bottom: 25px; }
+.menu-list { display: flex; flex-direction: column; gap: 14px; }
+
+.btn-menu {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.btn-menu.primary { background-color: #0088cc; color: white; }
+.btn-menu.primary:hover { background-color: #006699; }
+.btn-menu.secondary { background-color: #e4e6eb; color: #050505; }
+.btn-menu.secondary:hover { background-color: #d8dadf; }
+
+/* Style màn hình ThanhToanHoaDonGD */
+.card-dialog {
+    background: #ffffff;
+    width: 450px;
+    padding: 26px;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+h2 { margin-top: 0; color: #1a1a1a; font-size: 20px; margin-bottom: 18px; }
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-weight: bold; font-size: 13px; margin-bottom: 6px; }
+.form-group input { width: 100%; padding: 9px 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 14px; }
+.input-highlight { background-color: #fff9e6; font-weight: bold; color: #b78103; border-color: #ffe082 !important; }
+.badge { padding: 6px 12px; border-radius: 4px; font-weight: bold; font-size: 13px; display: inline-block; }
+.badge-pending { background-color: #ffe6e6; color: #d32f2f; }
+.badge-paid { background-color: #e8f5e9; color: #2e7d32; }
+.btn-group { display: flex; gap: 10px; margin-top: 24px; }
+.btn { padding: 10px 18px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 14px; }
+.btn-primary { background-color: #0088cc; color: white; }
+.btn-danger { background-color: #d90000; color: white; }
+📁 File: package.json
+{
+  "name": "quan-ly-nha-tro-coreweb",
+  "version": "1.0.0",
+  "description": "Demo 3-Layer Web App bam sat So do tham du Use Case Thanh toan hoa don",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}

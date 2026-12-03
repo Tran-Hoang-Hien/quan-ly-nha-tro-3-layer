@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ Thống Quản Lý Nhà Trọ Bảy Hạnh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-card">
+        <h2>HỆ THỐNG QUẢN LÝ NHÀ TRỌ BẢY HẠNH</h2>
+        <p class="subtitle">Màn hình điều khiển chính (QuanLyNhaTro_GD)</p>
+        
+        <div class="menu-list">
+            <!-- Nút 1: Mở màn hình ThanhToanHoaDonGD -->
+            <button class="btn-menu primary" onclick="quanLyGD.moManHinhThanhToan('HD202612_P101')">
+                1. Thanh toán hóa đơn
+            </button>
+            
+            <!-- Nút 2: Mở màn hình Báo cáo và xử lý sự cố -->
+            <button class="btn-menu secondary" onclick="alert('Chức năng Báo cáo và xử lý sự cố')">
+                2. Báo cáo và xử lý sự cố
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        const quanLyGD = new QuanLyNhaTro_GD();
+        quanLyGD.hienThi();
+    </script>
+</body>
+</html>
